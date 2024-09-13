@@ -3,13 +3,11 @@
 ## 플레이어블 캐릭터
 ### 클래스
 1. 게임 개발자
-- 특화 IDE : C#, C++,
-2. 딥러닝 연구원
-- 특화 IDE : Python,
-3. 백엔드 개발자
-- 특화 IDE : Java, SQL
-4. 프론트엔드 개발자
-- 특화 IDE : React, JS,
+- 특화 language : C#, C++
+2. AI 개발자
+- 특화 language : Python, R
+3. 웹 개발자
+- 특화 language : JavaScript, Java
 ### 스탯
 * 최대체력
 * 체력재생

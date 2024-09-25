@@ -26,6 +26,15 @@ Unity(C#)
 hello, world - 기본적인 미사일, 생성 시 적 추적
 private - 주변 몬스터를 공격하며 밀침
 
+## 적
+1. Syntax Error (;)
+2. Type Error
+3. Index Error
+4. Infinite Loop
+5. 예외처리
+6. Function call Error
+
+바이러스류 추가할지...
 
 
 

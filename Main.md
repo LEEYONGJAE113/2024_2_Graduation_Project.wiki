@@ -22,3 +22,10 @@
 * 게임의 요소를 활용해 컴퓨터 공학의 여러 내용을 공부할 수 있는 디지털 북을 출시
 * 세이브파일은 로컬 저장소와 연동(.JSON)
 * Steam/itch.io등의 플랫폼을 이용하여 업데이트를 즉각적으로 배포할 수 있도록 함
+
+- 플레이 화면
+
+<img width="406" alt="스크린샷 2024-12-18 오후 2 27 57" src="https://github.com/user-attachments/assets/d88dc9be-97f9-4fb3-a60c-d9996d089750" />
+<img width="406" alt="스크린샷 2024-12-18 오후 2 28 03" src="https://github.com/user-attachments/assets/62449cb4-de7b-421b-8020-cc66b2e7a401" />
+
+

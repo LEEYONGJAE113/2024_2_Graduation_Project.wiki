@@ -27,5 +27,7 @@
 
 <img width="406" alt="스크린샷 2024-12-18 오후 2 27 57" src="https://github.com/user-attachments/assets/d88dc9be-97f9-4fb3-a60c-d9996d089750" />
 <img width="406" alt="스크린샷 2024-12-18 오후 2 28 03" src="https://github.com/user-attachments/assets/62449cb4-de7b-421b-8020-cc66b2e7a401" />
+<img width="406" alt="스크린샷 2024-12-18 오후 2 29 50" src="https://github.com/user-attachments/assets/19dc94f3-a309-42c3-aba9-61e81513810f" />
+<img width="406" alt="스크린샷 2024-12-18 오후 2 30 31" src="https://github.com/user-attachments/assets/e732b99f-e9a0-45dc-a4ef-18ac9681c294" />
 
 
